@@ -1,4 +1,4 @@
-class Cpm < Formula
+class ClaudeProjectManager < Formula
   desc "Local macOS scheduler that polls GitHub and fires Claude Code routines"
   homepage "https://github.com/sixoverground/claude-project-manager"
   url "https://github.com/sixoverground/claude-project-manager/archive/refs/tags/v0.1.0.tar.gz"

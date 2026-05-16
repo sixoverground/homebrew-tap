@@ -5,12 +5,14 @@ Homebrew formulas for sixoverground tools.
 ## Install
 
 ```bash
-brew install sixoverground/tap/cpm
+brew install sixoverground/tap/claude-project-manager
 ```
+
+After installing, the binary is `cpm` (e.g. `cpm init`, `cpm status`).
 
 ## Formulas
 
-- **cpm** — [Claude Project Manager](https://github.com/sixoverground/claude-project-manager), a local macOS scheduler that polls GitHub and fires Claude Code routines as soon as phase PRs merge.
+- **claude-project-manager** ([source](https://github.com/sixoverground/claude-project-manager)) — a local macOS scheduler that polls GitHub and fires Claude Code routines as soon as phase PRs merge. Installs as `cpm`.
 
 ## Bumping a formula
 

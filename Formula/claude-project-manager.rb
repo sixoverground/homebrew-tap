@@ -1,8 +1,8 @@
 class ClaudeProjectManager < Formula
   desc "Local macOS scheduler that polls GitHub and fires Claude Code routines"
   homepage "https://github.com/sixoverground/claude-project-manager"
-  url "https://github.com/sixoverground/claude-project-manager/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "81ccd78f143b5af271c8eb845d2fc23ffc66354ac9fc861709ca5363165550f2"
+  url "https://github.com/sixoverground/claude-project-manager/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "7814b64e06e07dc54accd87a9efa7af3349acabd6a7308f96fc0cf1470570cb2"
   license "MIT"
 
   depends_on "jq"

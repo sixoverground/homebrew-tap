@@ -5,8 +5,8 @@ class ClaudeProjectManager < Formula
   sha256 "7814b64e06e07dc54accd87a9efa7af3349acabd6a7308f96fc0cf1470570cb2"
   license "MIT"
 
-  depends_on "jq"
   depends_on "gh"
+  depends_on "jq"
   depends_on :macos
 
   def install
